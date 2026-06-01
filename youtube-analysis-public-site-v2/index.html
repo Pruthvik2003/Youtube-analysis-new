@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>YouTube Pulse Analysis</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#overview" aria-label="YouTube Pulse home">
+        <span class="brand-mark">YT</span>
+        <span>
+          <strong>YouTube Analytics</strong>
+          <small>Live Content Dashboard</small>
+        </span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#overview" class="active">Overview</a>
+        <a href="#content">Content</a>
+        <a href="#graphs">Graphs</a>
+        <a href="#regions">Regions</a>
+        <a href="#signals">Signals</a>
+      </nav>
+      <div class="status-strip">
+        <span class="pulse-dot"></span>
+        <strong>Live</strong>
+        <span>Refresh 2.5s</span>
+      </div>
+    </header>
+
+    <main>
+        <section id="overview" class="desktop-header">
+          <div>
+            <p class="eyebrow">Real-time content performance dashboard</p>
+            <h1>YouTube Live Analytics Dashboard</h1>
+            <p class="lead">A standard desktop view for monitoring audience activity, content demand, retention, region trends, and creator signals.</p>
+          </div>
+        </section>
+
+        <section class="metrics" aria-label="Live metrics">
+          <article>
+            <span>Total viewers</span>
+            <strong id="totalViewers">0</strong>
+          </article>
+          <article>
+            <span>Watch minutes</span>
+            <strong id="watchMinutes">0</strong>
+          </article>
+          <article>
+            <span>Creators live</span>
+            <strong id="creatorsLive">0</strong>
+          </article>
+          <article>
+            <span>Avg retention</span>
+            <strong id="avgRetention">0%</strong>
+          </article>
+        </section>
+
+        <section class="workspace-grid">
+          <div class="workspace-main">
+            <section class="spotlight-card hero-art">
+            <span class="inside-name">Live Dashboard Overview</span>
+            <div class="section-heading">
+              <p>Generated picture</p>
+              <h2>Live Dashboard Overview</h2>
+            </div>
+            <div class="info-strip" aria-label="Live dashboard overview information">
+              <article>
+                <strong>Live audience pulse</strong>
+                <span>Tracks active viewers, watch minutes, creators online, and retention changes.</span>
+              </article>
+              <article>
+                <strong>Content comparison</strong>
+                <span>Compares long videos, shorts/reels, gaming, music, education, and lifestyle demand.</span>
+              </article>
+              <article>
+                <strong>Refresh behavior</strong>
+                <span>Updates every few seconds using a simulated live analytics feed.</span>
+              </article>
+            </div>
+            <img src="./assets/ai-dashboard.png" alt="Generated analytics dashboard artwork">
+            </section>
+
+            <section id="content" class="analysis-grid">
+          <div class="panel chart-panel">
+            <span class="inside-name">Content Share by Category</span>
+            <div class="section-heading">
+              <p>Content share</p>
+              <h2>Content Share by Category</h2>
+            </div>
+            <canvas id="shareChart" width="720" height="420" aria-label="Content share bar chart"></canvas>
+          </div>
+          <div class="panel feature-panel">
+            <span class="inside-name">Creator Ecosystem</span>
+            <div class="section-heading">
+              <p>Generated picture</p>
+              <h2>Creator Ecosystem</h2>
+            </div>
+            <img class="feature-image" src="./assets/ai-creator-grid.png" alt="Generated collage of creators and video categories">
+          </div>
+        </section>
+
+            <section id="graphs" class="graph-grid" aria-label="Python generated graphs">
+          <div class="panel">
+            <span class="inside-name">Hourly Viewer Trend</span>
+            <div class="section-heading">
+              <p>Python graph</p>
+              <h2>Hourly Viewer Trend</h2>
+            </div>
+            <img class="graph-image" src="./assets/graph-hourly-trend.png" alt="Python-generated hourly viewer trend graph">
+          </div>
+          <div class="panel">
+            <span class="inside-name">Device Split</span>
+            <div class="section-heading">
+              <p>Python graph</p>
+              <h2>Device Split</h2>
+            </div>
+            <img class="graph-image" src="./assets/graph-device-split.png" alt="Python-generated device split donut graph">
+          </div>
+          <div class="panel wide">
+            <span class="inside-name">Engagement Heatmap</span>
+            <div class="section-heading">
+              <p>Python graph</p>
+              <h2>Engagement Heatmap</h2>
+            </div>
+            <img class="graph-image" src="./assets/graph-engagement-heatmap.png" alt="Python-generated engagement heatmap">
+          </div>
+          <div class="panel">
+            <span class="inside-name">AI Content Studio</span>
+            <div class="section-heading">
+              <p>Generated picture</p>
+              <h2>AI Content Studio</h2>
+            </div>
+            <img class="graph-image" src="./assets/ai-content-studio.png" alt="Generated AI content studio artwork">
+          </div>
+        </section>
+
+            <section class="content-cards" id="cards" aria-label="Content type cards"></section>
+
+            <section id="regions" class="two-column">
+          <div class="panel">
+            <span class="inside-name">Regional Viewer Activity</span>
+            <div class="section-heading">
+              <p>Region feed</p>
+              <h2>Regional Viewer Activity</h2>
+            </div>
+            <div id="regionList" class="region-list"></div>
+          </div>
+          <div class="panel feature-panel">
+            <span class="inside-name">Global Watch Map</span>
+            <div class="section-heading">
+              <p>Generated picture</p>
+              <h2>Global Watch Map</h2>
+            </div>
+            <img class="feature-image" src="./assets/ai-global-feed.png" alt="Generated global media analytics map">
+          </div>
+        </section>
+
+            <section id="signals" class="signals">
+          <span class="inside-name">Fresh Platform Insights</span>
+          <div class="section-heading">
+            <p>Live signals</p>
+            <h2>Fresh Platform Insights</h2>
+          </div>
+          <div id="eventFeed" class="event-feed"></div>
+        </section>
+          </div>
+
+          <aside class="workspace-aside" aria-label="Dashboard summary rail">
+            <section class="spotlight-card compact">
+            <span class="inside-name">Analytics Control Wall</span>
+            <div class="section-heading">
+              <p>Generated picture</p>
+              <h2>Analytics Control Wall</h2>
+            </div>
+            <div class="control-notes" aria-label="Analytics control wall information">
+              <article>
+                <span>Signal routing</span>
+                <strong>Detects fast-moving content spikes</strong>
+              </article>
+              <article>
+                <span>Creator view</span>
+                <strong>Highlights which formats are gaining attention</strong>
+              </article>
+              <article>
+                <span>Decision layer</span>
+                <strong>Helps prioritize what to publish, boost, or monitor</strong>
+              </article>
+            </div>
+            <img class="feature-image" src="./assets/ai-analytics-wall.png" alt="Generated analytics control wall">
+            </section>
+          </aside>
+        </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
